@@ -1,0 +1,12 @@
+PASS: RISC-V firmware booted and answered JTAG ping
+Simulation progress: 1000000 CPU clocks, pc=000003a8
+Simulation progress: 2000000 CPU clocks, pc=000003a4
+Simulation progress: 3000000 CPU clocks, pc=000003b8
+Simulation progress: 4000000 CPU clocks, pc=000003d0
+Simulation progress: 5000000 CPU clocks, pc=000003c8
+PASS CPU: prediction=7, all 10 scores match, clocks=5621405
+PASS ACCELERATOR: prediction=7, all 10 scores match, clocks=155061
+Accelerator core clocks=126760
+SIMULATED CPU/accelerated speedup=36.253x
+CPU + CNN SOC SIMULATION PASSED (functional UART model)
+sim/tb_riscv_cnn_soc.sv:192: $stop called at 118762980000 (1ps)

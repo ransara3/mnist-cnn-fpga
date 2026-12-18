@@ -1,0 +1,9 @@
+{
+  "seven_segment_cpu": true,
+  "seven_segment_accelerator": true,
+  "lcd_readback": true,
+  "lcd_signal_simulation": true,
+  "lcd_visible": false,
+  "cold_start_tested": true,
+  "source": "User visual confirmation plus physical FPGA readback"
+}

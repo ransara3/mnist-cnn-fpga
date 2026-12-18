@@ -1,0 +1,291 @@
+{
+  "board": "DE2-115",
+  "device": "EP4CE115F29C7",
+  "timestamp_utc": "2026-12-17T07:30:55.483304+00:00",
+  "bitstream_sha256": "0b88f2f933a8a2d8e7261f39e48f295f7ded2bcd0eb7e5f4c9f01dcb8f7befb3",
+  "scope": "Physical FPGA; CPU and accelerator predictions and input checksums checked for ten vectors; internal scores are not exposed by this UART protocol.",
+  "result": "PASS",
+  "images": 10,
+  "comparisons": [
+    {
+      "image": "vectors/digit_0/image.png",
+      "clock_hz": 50000000,
+      "results": [
+        {
+          "mode": "cpu",
+          "prediction": 0,
+          "cycles": 5617019,
+          "compute_ms": 112.34038,
+          "accelerator_core_cycles": 0,
+          "accelerator_core_ms": 0.0,
+          "transaction_ms": 2751.560392999636
+        },
+        {
+          "mode": "accel",
+          "prediction": 0,
+          "cycles": 155061,
+          "compute_ms": 3.10122,
+          "accelerator_core_cycles": 126760,
+          "accelerator_core_ms": 2.5352,
+          "transaction_ms": 2606.051550000302
+        }
+      ],
+      "scope": "CPU software versus CPU-controlled acceleration; accelerated timing includes CPU pixel-copy/control overhead",
+      "speedup": 36.2245761345535,
+      "true_label": 0,
+      "expected_model_prediction": 0
+    },
+    {
+      "image": "vectors/digit_1/image.png",
+      "clock_hz": 50000000,
+      "results": [
+        {
+          "mode": "cpu",
+          "prediction": 1,
+          "cycles": 5622485,
+          "compute_ms": 112.4497,
+          "accelerator_core_cycles": 0,
+          "accelerator_core_ms": 0.0,
+          "transaction_ms": 2753.107190999799
+        },
+        {
+          "mode": "accel",
+          "prediction": 1,
+          "cycles": 155061,
+          "compute_ms": 3.10122,
+          "accelerator_core_cycles": 126760,
+          "accelerator_core_ms": 2.5352,
+          "transaction_ms": 2606.215689000237
+        }
+      ],
+      "scope": "CPU software versus CPU-controlled acceleration; accelerated timing includes CPU pixel-copy/control overhead",
+      "speedup": 36.259826777848716,
+      "true_label": 1,
+      "expected_model_prediction": 1
+    },
+    {
+      "image": "vectors/digit_2/image.png",
+      "clock_hz": 50000000,
+      "results": [
+        {
+          "mode": "cpu",
+          "prediction": 2,
+          "cycles": 5619125,
+          "compute_ms": 112.3825,
+          "accelerator_core_cycles": 0,
+          "accelerator_core_ms": 0.0,
+          "transaction_ms": 2755.8840309993684
+        },
+        {
+          "mode": "accel",
+          "prediction": 2,
+          "cycles": 155061,
+          "compute_ms": 3.10122,
+          "accelerator_core_cycles": 126760,
+          "accelerator_core_ms": 2.5352,
+          "transaction_ms": 2604.8520009999265
+        }
+      ],
+      "scope": "CPU software versus CPU-controlled acceleration; accelerated timing includes CPU pixel-copy/control overhead",
+      "speedup": 36.238157886251216,
+      "true_label": 2,
+      "expected_model_prediction": 2
+    },
+    {
+      "image": "vectors/digit_3/image.png",
+      "clock_hz": 50000000,
+      "results": [
+        {
+          "mode": "cpu",
+          "prediction": 5,
+          "cycles": 5617311,
+          "compute_ms": 112.34622,
+          "accelerator_core_cycles": 0,
+          "accelerator_core_ms": 0.0,
+          "transaction_ms": 2753.788961000282
+        },
+        {
+          "mode": "accel",
+          "prediction": 5,
+          "cycles": 155061,
+          "compute_ms": 3.10122,
+          "accelerator_core_cycles": 126760,
+          "accelerator_core_ms": 2.5352,
+          "transaction_ms": 2604.6630690007078
+        }
+      ],
+      "scope": "CPU software versus CPU-controlled acceleration; accelerated timing includes CPU pixel-copy/control overhead",
+      "speedup": 36.226459264418516,
+      "true_label": 3,
+      "expected_model_prediction": 5
+    },
+    {
+      "image": "vectors/digit_4/image.png",
+      "clock_hz": 50000000,
+      "results": [
+        {
+          "mode": "cpu",
+          "prediction": 4,
+          "cycles": 5619086,
+          "compute_ms": 112.38172,
+          "accelerator_core_cycles": 0,
+          "accelerator_core_ms": 0.0,
+          "transaction_ms": 2754.0127380007107
+        },
+        {
+          "mode": "accel",
+          "prediction": 4,
+          "cycles": 155061,
+          "compute_ms": 3.10122,
+          "accelerator_core_cycles": 126760,
+          "accelerator_core_ms": 2.5352,
+          "transaction_ms": 2605.3938790000757
+        }
+      ],
+      "scope": "CPU software versus CPU-controlled acceleration; accelerated timing includes CPU pixel-copy/control overhead",
+      "speedup": 36.23790637233089,
+      "true_label": 4,
+      "expected_model_prediction": 4
+    },
+    {
+      "image": "vectors/digit_5/image.png",
+      "clock_hz": 50000000,
+      "results": [
+        {
+          "mode": "cpu",
+          "prediction": 5,
+          "cycles": 5618871,
+          "compute_ms": 112.37742,
+          "accelerator_core_cycles": 0,
+          "accelerator_core_ms": 0.0,
+          "transaction_ms": 2750.24034100079
+        },
+        {
+          "mode": "accel",
+          "prediction": 5,
+          "cycles": 155061,
+          "compute_ms": 3.10122,
+          "accelerator_core_cycles": 126760,
+          "accelerator_core_ms": 2.5352,
+          "transaction_ms": 2606.303859000036
+        }
+      ],
+      "scope": "CPU software versus CPU-controlled acceleration; accelerated timing includes CPU pixel-copy/control overhead",
+      "speedup": 36.236519821231646,
+      "true_label": 5,
+      "expected_model_prediction": 5
+    },
+    {
+      "image": "vectors/digit_6/image.png",
+      "clock_hz": 50000000,
+      "results": [
+        {
+          "mode": "cpu",
+          "prediction": 6,
+          "cycles": 5616906,
+          "compute_ms": 112.33812,
+          "accelerator_core_cycles": 0,
+          "accelerator_core_ms": 0.0,
+          "transaction_ms": 2750.419463000071
+        },
+        {
+          "mode": "accel",
+          "prediction": 6,
+          "cycles": 155061,
+          "compute_ms": 3.10122,
+          "accelerator_core_cycles": 126760,
+          "accelerator_core_ms": 2.5352,
+          "transaction_ms": 2604.5597989996168
+        }
+      ],
+      "scope": "CPU software versus CPU-controlled acceleration; accelerated timing includes CPU pixel-copy/control overhead",
+      "speedup": 36.223847389092036,
+      "true_label": 6,
+      "expected_model_prediction": 6
+    },
+    {
+      "image": "vectors/digit_7/image.png",
+      "clock_hz": 50000000,
+      "results": [
+        {
+          "mode": "cpu",
+          "prediction": 7,
+          "cycles": 5621405,
+          "compute_ms": 112.4281,
+          "accelerator_core_cycles": 0,
+          "accelerator_core_ms": 0.0,
+          "transaction_ms": 2754.162305999671
+        },
+        {
+          "mode": "accel",
+          "prediction": 7,
+          "cycles": 155061,
+          "compute_ms": 3.10122,
+          "accelerator_core_cycles": 126760,
+          "accelerator_core_ms": 2.5352,
+          "transaction_ms": 2606.0460449998573
+        }
+      ],
+      "scope": "CPU software versus CPU-controlled acceleration; accelerated timing includes CPU pixel-copy/control overhead",
+      "speedup": 36.252861776978094,
+      "true_label": 7,
+      "expected_model_prediction": 7
+    },
+    {
+      "image": "vectors/digit_8/image.png",
+      "clock_hz": 50000000,
+      "results": [
+        {
+          "mode": "cpu",
+          "prediction": 8,
+          "cycles": 5617937,
+          "compute_ms": 112.35874,
+          "accelerator_core_cycles": 0,
+          "accelerator_core_ms": 0.0,
+          "transaction_ms": 2754.914586000268
+        },
+        {
+          "mode": "accel",
+          "prediction": 8,
+          "cycles": 155061,
+          "compute_ms": 3.10122,
+          "accelerator_core_cycles": 126760,
+          "accelerator_core_ms": 2.5352,
+          "transaction_ms": 2604.4010100004016
+        }
+      ],
+      "scope": "CPU software versus CPU-controlled acceleration; accelerated timing includes CPU pixel-copy/control overhead",
+      "speedup": 36.23049638529353,
+      "true_label": 8,
+      "expected_model_prediction": 8
+    },
+    {
+      "image": "vectors/digit_9/image.png",
+      "clock_hz": 50000000,
+      "results": [
+        {
+          "mode": "cpu",
+          "prediction": 9,
+          "cycles": 5620884,
+          "compute_ms": 112.41768,
+          "accelerator_core_cycles": 0,
+          "accelerator_core_ms": 0.0,
+          "transaction_ms": 2754.040132999762
+        },
+        {
+          "mode": "accel",
+          "prediction": 9,
+          "cycles": 155061,
+          "compute_ms": 3.10122,
+          "accelerator_core_cycles": 126760,
+          "accelerator_core_ms": 2.5352,
+          "transaction_ms": 2606.074491000072
+        }
+      ],
+      "scope": "CPU software versus CPU-controlled acceleration; accelerated timing includes CPU pixel-copy/control overhead",
+      "speedup": 36.249501808965505,
+      "true_label": 9,
+      "expected_model_prediction": 9
+    }
+  ]
+}

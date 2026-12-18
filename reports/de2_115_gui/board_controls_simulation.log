@@ -1,0 +1,2 @@
+PASS: all three keys debounce, held keys do not repeat; LCD initialization, 32 characters, row addresses and enable timing
+sim/tb_board_controls.sv:49: $finish called at 12457500000 (1ps)

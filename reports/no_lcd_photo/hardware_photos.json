@@ -1,0 +1,438 @@
+{
+  "board": "DE2-115",
+  "protocol_version": 3,
+  "result": "PASS",
+  "images": 9,
+  "recognition_correct": 9,
+  "scope": "These nine user photos only, with final cleanup/centring/slant correction; CPU and accelerator both match their filename labels. Not a held-out accuracy evaluation.",
+  "bitstream_sha256": "158617cf32849064e6e2ecf43cc9ccc930b48257e49ebb69ed1caa5efd23c767",
+  "comparisons": [
+    {
+      "image": "handwritten_digits/1.jpeg",
+      "expected_label": 1,
+      "upload": {
+        "generation": 19,
+        "checksum": 6371,
+        "upload_ms": 2605.0076259998605,
+        "bytes": 784
+      },
+      "preprocessing": {
+        "polarity": "dark",
+        "center": true,
+        "enhance": true,
+        "crop_box": null,
+        "cleanup": 18,
+        "stroke": "normal",
+        "deskew": true,
+        "candidate_regions": 2,
+        "warnings": [
+          "Several ink regions found. Use Crop photo to isolate one digit."
+        ]
+      },
+      "results": [
+        {
+          "event": "result",
+          "generation": 19,
+          "run_id": 20,
+          "mode": "cpu",
+          "prediction": 1,
+          "cycles": 5607160,
+          "compute_ms": 112.1432,
+          "accelerator_core_cycles": 0,
+          "accelerator_core_ms": 0.0,
+          "checksum": 6371
+        },
+        {
+          "event": "result",
+          "generation": 19,
+          "run_id": 20,
+          "mode": "accel",
+          "prediction": 1,
+          "cycles": 155089,
+          "compute_ms": 3.10178,
+          "accelerator_core_cycles": 126760,
+          "accelerator_core_ms": 2.5352,
+          "checksum": 6371
+        }
+      ]
+    },
+    {
+      "image": "handwritten_digits/2.jpeg",
+      "expected_label": 2,
+      "upload": {
+        "generation": 20,
+        "checksum": 10774,
+        "upload_ms": 2605.4891960011446,
+        "bytes": 784
+      },
+      "preprocessing": {
+        "polarity": "dark",
+        "center": true,
+        "enhance": true,
+        "crop_box": null,
+        "cleanup": 18,
+        "stroke": "normal",
+        "deskew": true,
+        "candidate_regions": 1,
+        "warnings": []
+      },
+      "results": [
+        {
+          "event": "result",
+          "generation": 20,
+          "run_id": 21,
+          "mode": "cpu",
+          "prediction": 2,
+          "cycles": 5608018,
+          "compute_ms": 112.16036,
+          "accelerator_core_cycles": 0,
+          "accelerator_core_ms": 0.0,
+          "checksum": 10774
+        },
+        {
+          "event": "result",
+          "generation": 20,
+          "run_id": 21,
+          "mode": "accel",
+          "prediction": 2,
+          "cycles": 155089,
+          "compute_ms": 3.10178,
+          "accelerator_core_cycles": 126760,
+          "accelerator_core_ms": 2.5352,
+          "checksum": 10774
+        }
+      ]
+    },
+    {
+      "image": "handwritten_digits/3.jpeg",
+      "expected_label": 3,
+      "upload": {
+        "generation": 21,
+        "checksum": 10293,
+        "upload_ms": 2605.254321000757,
+        "bytes": 784
+      },
+      "preprocessing": {
+        "polarity": "dark",
+        "center": true,
+        "enhance": true,
+        "crop_box": null,
+        "cleanup": 18,
+        "stroke": "normal",
+        "deskew": true,
+        "candidate_regions": 2,
+        "warnings": [
+          "Several ink regions found. Use Crop photo to isolate one digit."
+        ]
+      },
+      "results": [
+        {
+          "event": "result",
+          "generation": 21,
+          "run_id": 22,
+          "mode": "cpu",
+          "prediction": 3,
+          "cycles": 5606745,
+          "compute_ms": 112.1349,
+          "accelerator_core_cycles": 0,
+          "accelerator_core_ms": 0.0,
+          "checksum": 10293
+        },
+        {
+          "event": "result",
+          "generation": 21,
+          "run_id": 22,
+          "mode": "accel",
+          "prediction": 3,
+          "cycles": 155089,
+          "compute_ms": 3.10178,
+          "accelerator_core_cycles": 126760,
+          "accelerator_core_ms": 2.5352,
+          "checksum": 10293
+        }
+      ]
+    },
+    {
+      "image": "handwritten_digits/4.jpeg",
+      "expected_label": 4,
+      "upload": {
+        "generation": 22,
+        "checksum": 9569,
+        "upload_ms": 2604.8000440005126,
+        "bytes": 784
+      },
+      "preprocessing": {
+        "polarity": "dark",
+        "center": true,
+        "enhance": true,
+        "crop_box": null,
+        "cleanup": 18,
+        "stroke": "normal",
+        "deskew": true,
+        "candidate_regions": 1,
+        "warnings": []
+      },
+      "results": [
+        {
+          "event": "result",
+          "generation": 22,
+          "run_id": 23,
+          "mode": "cpu",
+          "prediction": 4,
+          "cycles": 5602979,
+          "compute_ms": 112.05958,
+          "accelerator_core_cycles": 0,
+          "accelerator_core_ms": 0.0,
+          "checksum": 9569
+        },
+        {
+          "event": "result",
+          "generation": 22,
+          "run_id": 23,
+          "mode": "accel",
+          "prediction": 4,
+          "cycles": 155089,
+          "compute_ms": 3.10178,
+          "accelerator_core_cycles": 126760,
+          "accelerator_core_ms": 2.5352,
+          "checksum": 9569
+        }
+      ]
+    },
+    {
+      "image": "handwritten_digits/5.jpeg",
+      "expected_label": 5,
+      "upload": {
+        "generation": 23,
+        "checksum": 11067,
+        "upload_ms": 2604.7256870006095,
+        "bytes": 784
+      },
+      "preprocessing": {
+        "polarity": "dark",
+        "center": true,
+        "enhance": true,
+        "crop_box": null,
+        "cleanup": 18,
+        "stroke": "normal",
+        "deskew": true,
+        "candidate_regions": 1,
+        "warnings": []
+      },
+      "results": [
+        {
+          "event": "result",
+          "generation": 23,
+          "run_id": 24,
+          "mode": "cpu",
+          "prediction": 5,
+          "cycles": 5603567,
+          "compute_ms": 112.07134,
+          "accelerator_core_cycles": 0,
+          "accelerator_core_ms": 0.0,
+          "checksum": 11067
+        },
+        {
+          "event": "result",
+          "generation": 23,
+          "run_id": 24,
+          "mode": "accel",
+          "prediction": 5,
+          "cycles": 155089,
+          "compute_ms": 3.10178,
+          "accelerator_core_cycles": 126760,
+          "accelerator_core_ms": 2.5352,
+          "checksum": 11067
+        }
+      ]
+    },
+    {
+      "image": "handwritten_digits/6.jpeg",
+      "expected_label": 6,
+      "upload": {
+        "generation": 24,
+        "checksum": 10881,
+        "upload_ms": 2606.296490001114,
+        "bytes": 784
+      },
+      "preprocessing": {
+        "polarity": "dark",
+        "center": true,
+        "enhance": true,
+        "crop_box": null,
+        "cleanup": 18,
+        "stroke": "normal",
+        "deskew": true,
+        "candidate_regions": 1,
+        "warnings": []
+      },
+      "results": [
+        {
+          "event": "result",
+          "generation": 24,
+          "run_id": 25,
+          "mode": "cpu",
+          "prediction": 6,
+          "cycles": 5605244,
+          "compute_ms": 112.10488,
+          "accelerator_core_cycles": 0,
+          "accelerator_core_ms": 0.0,
+          "checksum": 10881
+        },
+        {
+          "event": "result",
+          "generation": 24,
+          "run_id": 25,
+          "mode": "accel",
+          "prediction": 6,
+          "cycles": 155089,
+          "compute_ms": 3.10178,
+          "accelerator_core_cycles": 126760,
+          "accelerator_core_ms": 2.5352,
+          "checksum": 10881
+        }
+      ]
+    },
+    {
+      "image": "handwritten_digits/7.jpeg",
+      "expected_label": 7,
+      "upload": {
+        "generation": 25,
+        "checksum": 7753,
+        "upload_ms": 2605.1566879996244,
+        "bytes": 784
+      },
+      "preprocessing": {
+        "polarity": "dark",
+        "center": true,
+        "enhance": true,
+        "crop_box": null,
+        "cleanup": 18,
+        "stroke": "normal",
+        "deskew": true,
+        "candidate_regions": 1,
+        "warnings": []
+      },
+      "results": [
+        {
+          "event": "result",
+          "generation": 25,
+          "run_id": 26,
+          "mode": "cpu",
+          "prediction": 7,
+          "cycles": 5606139,
+          "compute_ms": 112.12278,
+          "accelerator_core_cycles": 0,
+          "accelerator_core_ms": 0.0,
+          "checksum": 7753
+        },
+        {
+          "event": "result",
+          "generation": 25,
+          "run_id": 26,
+          "mode": "accel",
+          "prediction": 7,
+          "cycles": 155089,
+          "compute_ms": 3.10178,
+          "accelerator_core_cycles": 126760,
+          "accelerator_core_ms": 2.5352,
+          "checksum": 7753
+        }
+      ]
+    },
+    {
+      "image": "handwritten_digits/8.jpeg",
+      "expected_label": 8,
+      "upload": {
+        "generation": 26,
+        "checksum": 9360,
+        "upload_ms": 2604.486406000433,
+        "bytes": 784
+      },
+      "preprocessing": {
+        "polarity": "dark",
+        "center": true,
+        "enhance": true,
+        "crop_box": null,
+        "cleanup": 18,
+        "stroke": "normal",
+        "deskew": true,
+        "candidate_regions": 1,
+        "warnings": []
+      },
+      "results": [
+        {
+          "event": "result",
+          "generation": 26,
+          "run_id": 27,
+          "mode": "cpu",
+          "prediction": 8,
+          "cycles": 5605183,
+          "compute_ms": 112.10366,
+          "accelerator_core_cycles": 0,
+          "accelerator_core_ms": 0.0,
+          "checksum": 9360
+        },
+        {
+          "event": "result",
+          "generation": 26,
+          "run_id": 27,
+          "mode": "accel",
+          "prediction": 8,
+          "cycles": 155089,
+          "compute_ms": 3.10178,
+          "accelerator_core_cycles": 126760,
+          "accelerator_core_ms": 2.5352,
+          "checksum": 9360
+        }
+      ]
+    },
+    {
+      "image": "handwritten_digits/9.jpeg",
+      "expected_label": 9,
+      "upload": {
+        "generation": 27,
+        "checksum": 10180,
+        "upload_ms": 2604.763022000043,
+        "bytes": 784
+      },
+      "preprocessing": {
+        "polarity": "dark",
+        "center": true,
+        "enhance": true,
+        "crop_box": null,
+        "cleanup": 18,
+        "stroke": "normal",
+        "deskew": true,
+        "candidate_regions": 1,
+        "warnings": []
+      },
+      "results": [
+        {
+          "event": "result",
+          "generation": 27,
+          "run_id": 28,
+          "mode": "cpu",
+          "prediction": 9,
+          "cycles": 5608685,
+          "compute_ms": 112.1737,
+          "accelerator_core_cycles": 0,
+          "accelerator_core_ms": 0.0,
+          "checksum": 10180
+        },
+        {
+          "event": "result",
+          "generation": 27,
+          "run_id": 28,
+          "mode": "accel",
+          "prediction": 9,
+          "cycles": 155089,
+          "compute_ms": 3.10178,
+          "accelerator_core_cycles": 126760,
+          "accelerator_core_ms": 2.5352,
+          "checksum": 10180
+        }
+      ]
+    }
+  ]
+}

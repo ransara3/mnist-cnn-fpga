@@ -1,0 +1,16 @@
+Fitter Status : Successful - Wed Dec 16 19:00:04 2026
+Quartus Prime Version : 16.1.0 Build 196 10/24/2016 SJ Lite Edition
+Revision Name : de0_riscv_cnn
+Top-level Entity Name : riscv_cnn_top
+Family : Cyclone IV E
+Device : EP4CE22F17C6
+Timing Models : Final
+Total logic elements : 3,940 / 22,320 ( 18 % )
+    Total combinational functions : 3,797 / 22,320 ( 17 % )
+    Dedicated logic registers : 1,689 / 22,320 ( 8 % )
+Total registers : 1689
+Total pins : 9 / 154 ( 6 % )
+Total virtual pins : 0
+Total memory bits : 323,152 / 608,256 ( 53 % )
+Embedded Multiplier 9-bit elements : 14 / 132 ( 11 % )
+Total PLLs : 0 / 4 ( 0 % )

@@ -1,0 +1,25 @@
+test_accepts_quartus_24_shared_id_label (test_board_programming.BoardProgrammingTests.test_accepts_quartus_24_shared_id_label) ... ok
+test_default_selects_de2_build (test_board_programming.BoardProgrammingTests.test_default_selects_de2_build) ... ok
+test_fitted_pins_and_voltages (test_board_programming.BoardProgrammingTests.test_fitted_pins_and_voltages) ... ok
+test_legacy_board_is_explicit (test_board_programming.BoardProgrammingTests.test_legacy_board_is_explicit) ... ok
+test_list_never_programs (test_board_programming.BoardProgrammingTests.test_list_never_programs) ... ok
+test_original_sof_still_matches_manifest (test_board_programming.BoardProgrammingTests.test_original_sof_still_matches_manifest) ... ok
+test_rejects_similar_device_number (test_board_programming.BoardProgrammingTests.test_rejects_similar_device_number) ... ok
+test_rejects_wrong_fpga_before_programming (test_board_programming.BoardProgrammingTests.test_rejects_wrong_fpga_before_programming) ... ok
+test_rejects_wrong_id_even_with_matching_label (test_board_programming.BoardProgrammingTests.test_rejects_wrong_id_even_with_matching_label) ... ok
+test_dialog_maps_before_grabbing_and_applies_source_coordinates (test_crop_dialog.CropDialogTests.test_dialog_maps_before_grabbing_and_applies_source_coordinates) ... ok
+test_empty_photo_requests_a_clearer_crop (test_gui_protocol.GuiProtocolTests.test_empty_photo_requests_a_clearer_crop) ... ok
+test_fragmented_upload_and_async_event (test_gui_protocol.GuiProtocolTests.test_fragmented_upload_and_async_event) ... ok
+test_image_preparation (test_gui_protocol.GuiProtocolTests.test_image_preparation) ... ok
+test_known_crc_vector (test_gui_protocol.GuiProtocolTests.test_known_crc_vector) ... ok
+test_light_mnist_pixels_are_preserved (test_gui_protocol.GuiProtocolTests.test_light_mnist_pixels_are_preserved) ... ok
+test_manual_crop_and_photograph_cleanup (test_gui_protocol.GuiProtocolTests.test_manual_crop_and_photograph_cleanup) ... ok
+test_preserves_every_supplied_vector (test_gui_protocol.GuiProtocolTests.test_preserves_every_supplied_vector) ... ok
+test_reject_stale_image_and_checksum (test_gui_protocol.GuiProtocolTests.test_reject_stale_image_and_checksum) ... ok
+test_result_and_corruption (test_gui_protocol.GuiProtocolTests.test_result_and_corruption) ... ok
+test_slant_correction_straightens_a_diagonal_stroke (test_gui_protocol.GuiProtocolTests.test_slant_correction_straightens_a_diagonal_stroke) ... ok
+
+----------------------------------------------------------------------
+Ran 20 tests in 0.885s
+
+OK

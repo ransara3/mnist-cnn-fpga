@@ -1,0 +1,127 @@
+# catch {quit -sim}
+# 0
+# onerror {abort}
+# if {![file exists work]} {vlib work}
+# vlog rtl/cpu/picorv32.v
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 16:55:02 on Dec 16,2026
+# vlog -reportprogress 300 rtl/cpu/picorv32.v 
+# -- Compiling module picorv32
+# -- Compiling module picorv32_regs
+# -- Compiling module picorv32_pcpi_mul
+# -- Compiling module picorv32_pcpi_fast_mul
+# -- Compiling module picorv32_pcpi_div
+# -- Compiling module picorv32_axi
+# -- Compiling module picorv32_axi_adapter
+# -- Compiling module picorv32_wb
+# 
+# Top level modules:
+# 	picorv32_regs
+# 	picorv32_axi
+# 	picorv32_wb
+# End time: 16:55:02 on Dec 16,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# vlog rtl/cpu/cpu_ram32.v rtl/cpu/riscv_cnn_soc.v
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 16:55:02 on Dec 16,2026
+# vlog -reportprogress 300 rtl/cpu/cpu_ram32.v rtl/cpu/riscv_cnn_soc.v 
+# -- Compiling module cpu_ram32
+# -- Compiling module riscv_cnn_soc
+# 
+# Top level modules:
+# 	riscv_cnn_soc
+# End time: 16:55:02 on Dec 16,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# vlog rtl/mac16_acc40.v rtl/conv_layer.v rtl/pool_relu.v
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 16:55:02 on Dec 16,2026
+# vlog -reportprogress 300 rtl/mac16_acc40.v rtl/conv_layer.v rtl/pool_relu.v 
+# -- Compiling module mac16_acc40
+# -- Compiling module conv_layer
+# -- Compiling module pool_relu
+# 
+# Top level modules:
+# 	conv_layer
+# 	pool_relu
+# End time: 16:55:02 on Dec 16,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# vlog rtl/fc_layer.v rtl/cnn_core.v
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 16:55:03 on Dec 16,2026
+# vlog -reportprogress 300 rtl/fc_layer.v rtl/cnn_core.v 
+# -- Compiling module fc_layer
+# -- Compiling module cnn_core
+# 
+# Top level modules:
+# 	cnn_core
+# End time: 16:55:03 on Dec 16,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# vlog -sv sim/tb_riscv_cnn_soc.sv
+# Model Technology ModelSim - Intel FPGA Edition vlog 10.5b Compiler 2016.10 Oct  5 2016
+# Start time: 16:55:03 on Dec 16,2026
+# vlog -reportprogress 300 -sv sim/tb_riscv_cnn_soc.sv 
+# -- Compiling module tb_riscv_cnn_soc
+# 
+# Top level modules:
+# 	tb_riscv_cnn_soc
+# End time: 16:55:03 on Dec 16,2026, Elapsed time: 0:00:00
+# Errors: 0, Warnings: 0
+# vsim -voptargs=+acc work.tb_riscv_cnn_soc
+# vsim -voptargs="+acc" work.tb_riscv_cnn_soc 
+# Start time: 16:55:03 on Dec 16,2026
+# Loading sv_std.std
+# Loading work.tb_riscv_cnn_soc
+# Loading work.riscv_cnn_soc
+# Loading work.picorv32
+# Loading work.cpu_ram32
+# Loading work.cnn_core
+# Loading work.conv_layer
+# Loading work.mac16_acc40
+# Loading work.pool_relu
+# Loading work.fc_layer
+# Loading work.picorv32_pcpi_fast_mul
+# Loading work.picorv32_pcpi_div
+# ** Warning: (vsim-3017) rtl/cpu/riscv_cnn_soc.v(37): [TFMPC] - Too few port connections. Expected 27, found 15.
+#    Time: 0 ps  Iteration: 0  Instance: /tb_riscv_cnn_soc/dut/cpu File: rtl/cpu/picorv32.v
+# ** Warning: (vsim-3722) rtl/cpu/riscv_cnn_soc.v(37): [TFMPC] - Missing connection for port 'mem_la_read'.
+# ** Warning: (vsim-3722) rtl/cpu/riscv_cnn_soc.v(37): [TFMPC] - Missing connection for port 'mem_la_write'.
+# ** Warning: (vsim-3722) rtl/cpu/riscv_cnn_soc.v(37): [TFMPC] - Missing connection for port 'mem_la_addr'.
+# ** Warning: (vsim-3722) rtl/cpu/riscv_cnn_soc.v(37): [TFMPC] - Missing connection for port 'mem_la_wdata'.
+# ** Warning: (vsim-3722) rtl/cpu/riscv_cnn_soc.v(37): [TFMPC] - Missing connection for port 'mem_la_wstrb'.
+# ** Warning: (vsim-3722) rtl/cpu/riscv_cnn_soc.v(37): [TFMPC] - Missing connection for port 'pcpi_valid'.
+# ** Warning: (vsim-3722) rtl/cpu/riscv_cnn_soc.v(37): [TFMPC] - Missing connection for port 'pcpi_insn'.
+# ** Warning: (vsim-3722) rtl/cpu/riscv_cnn_soc.v(37): [TFMPC] - Missing connection for port 'pcpi_rs1'.
+# ** Warning: (vsim-3722) rtl/cpu/riscv_cnn_soc.v(37): [TFMPC] - Missing connection for port 'pcpi_rs2'.
+# ** Warning: (vsim-3722) rtl/cpu/riscv_cnn_soc.v(37): [TFMPC] - Missing connection for port 'eoi'.
+# ** Warning: (vsim-3722) rtl/cpu/riscv_cnn_soc.v(37): [TFMPC] - Missing connection for port 'trace_valid'.
+# ** Warning: (vsim-3722) rtl/cpu/riscv_cnn_soc.v(37): [TFMPC] - Missing connection for port 'trace_data'.
+# add wave -radix ascii sim:/tb_riscv_cnn_soc/processing_stage
+# add wave -radix decimal sim:/tb_riscv_cnn_soc/expected_digit
+# add wave -radix decimal sim:/tb_riscv_cnn_soc/cpu_prediction
+# add wave -radix decimal sim:/tb_riscv_cnn_soc/accel_prediction
+# add wave -radix unsigned sim:/tb_riscv_cnn_soc/cpu_cycles
+# add wave -radix unsigned sim:/tb_riscv_cnn_soc/accel_cycles
+# add wave -radix unsigned sim:/tb_riscv_cnn_soc/core_cycles
+# add wave sim:/tb_riscv_cnn_soc/test_pass
+# add wave sim:/tb_riscv_cnn_soc/cpu_trap
+# add wave sim:/tb_riscv_cnn_soc/bus_fault
+# run -all
+# PASS: RISC-V firmware booted and answered JTAG ping
+# Simulation progress: 1000000 CPU clocks, pc=000003a8
+# Simulation progress: 2000000 CPU clocks, pc=000003a4
+# Simulation progress: 3000000 CPU clocks, pc=000003b8
+# Simulation progress: 4000000 CPU clocks, pc=000003d0
+# Simulation progress: 5000000 CPU clocks, pc=000003c8
+# PASS CPU: prediction=7, all 10 scores match, clocks=5621405
+# PASS ACCELERATOR: prediction=7, all 10 scores match, clocks=155061
+# Accelerator core clocks=126760
+# SIMULATED CPU/accelerated speedup=36.253x
+# CPU + CNN SOC SIMULATION PASSED (functional UART model)
+# ** Note: $stop    : sim/tb_riscv_cnn_soc.sv(192)
+#    Time: 118762980 ns  Iteration: 1  Instance: /tb_riscv_cnn_soc
+# Break in Module tb_riscv_cnn_soc at sim/tb_riscv_cnn_soc.sv line 192
+# wave zoom full
+# 0 ps
+# 124701129 ns
+# End time: 17:11:18 on Dec 16,2026, Elapsed time: 0:16:15
+# Errors: 0, Warnings: 13

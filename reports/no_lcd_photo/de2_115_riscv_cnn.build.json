@@ -1,0 +1,15 @@
+{
+  "board": "de2-115",
+  "device": "EP4CE115F29C7",
+  "clock_hz": 50000000,
+  "sof": "output_files/de2_115_riscv/de2_115_riscv_cnn.sof",
+  "sha256": "158617cf32849064e6e2ecf43cc9ccc930b48257e49ebb69ed1caa5efd23c767",
+  "minimum_reported_slack_ns": 0.088,
+  "board_pins_checked": true,
+  "quartus_root": "/home/ransara/altera_lite/24.1std/quartus",
+  "physical_board_tested": true,
+  "hardware_validation_report": "reports/no_lcd_photo/hardware_photos.json",
+  "protocol_version": 3,
+  "single_hex_display_user_confirmed": true,
+  "lcd_support": false
+}

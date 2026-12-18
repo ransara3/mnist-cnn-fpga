@@ -1,0 +1,2 @@
+QUARTUS_VERSION = "24.1std.0"
+PROJECT_REVISION = "de2_115_riscv_cnn"

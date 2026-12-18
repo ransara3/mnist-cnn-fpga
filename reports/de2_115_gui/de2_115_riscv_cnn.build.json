@@ -1,0 +1,16 @@
+{
+  "board": "de2-115",
+  "device": "EP4CE115F29C7",
+  "clock_hz": 50000000,
+  "sof": "output_files/de2_115_riscv/de2_115_riscv_cnn.sof",
+  "sha256": "4ab0298fbceafb0c054ba1790dcfd26882949dbc5ea1dd9c43b7d57cb07b5ab4",
+  "minimum_reported_slack_ns": 0.137,
+  "board_pins_checked": true,
+  "quartus_root": "/home/ransara/altera_lite/24.1std/quartus",
+  "physical_board_tested": true,
+  "hardware_validation_report": "reports/de2_115_gui/gui_app_hardware.json",
+  "seven_segment_displays_user_confirmed": true,
+  "lcd_text_readback_verified": true,
+  "lcd_physical_display_verified": false,
+  "lcd_cold_power_cycle_test": "User reports still completely blank; MMIO text readback and inference pass"
+}

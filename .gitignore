@@ -1,0 +1,41 @@
+.venv/
+__pycache__/
+*.pyc
+db/
+incremental_db/
+work/
+ramfix_work/
+.qsys_edit/
+*.qws
+*.wlf
+transcript
+output_files/
+data/
+firmware/*.o
+firmware/verify_cnn_sw_host
+outputs/last_input_riscv.png
+outputs/riscv_comparison.json
+
+outputs/gui_input_*.png
+outputs/gui_results.json
+
+# Local archives and generated tool state
+/backups/
+*.cdf
+*.bak
+*.swp
+.DS_Store
+Thumbs.db
+
+# Local secrets
+.env
+.env.*
+!.env.example
+
+# Firmware intermediates (keep HEX/MIF initialization images)
+firmware/*.elf
+firmware/*.bin
+firmware/*.map
+
+# Multi-digit recognition sessions
+outputs/number_*/

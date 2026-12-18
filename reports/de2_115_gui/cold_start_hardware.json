@@ -1,0 +1,281 @@
+{
+  "cold_power_cycle": true,
+  "bitstream_sha256": "4ab0298fbceafb0c054ba1790dcfd26882949dbc5ea1dd9c43b7d57cb07b5ab4",
+  "events": [
+    {
+      "event": "start",
+      "generation": 2,
+      "modes": 3,
+      "run_id": 1,
+      "trigger": "GUI"
+    },
+    {
+      "event": "result",
+      "generation": 2,
+      "run_id": 1,
+      "mode": "cpu",
+      "prediction": 7,
+      "cycles": 5609425,
+      "compute_ms": 112.1885,
+      "accelerator_core_cycles": 0,
+      "accelerator_core_ms": 0.0,
+      "checksum": 18454
+    },
+    {
+      "event": "result",
+      "generation": 2,
+      "run_id": 1,
+      "mode": "accel",
+      "prediction": 7,
+      "cycles": 155077,
+      "compute_ms": 3.10154,
+      "accelerator_core_cycles": 126760,
+      "accelerator_core_ms": 2.5352,
+      "checksum": 18454
+    },
+    {
+      "event": "complete",
+      "generation": 2,
+      "run_id": 1,
+      "modes": 3
+    },
+    {
+      "event": "start",
+      "generation": 2,
+      "modes": 3,
+      "run_id": 2,
+      "trigger": "GUI"
+    },
+    {
+      "event": "result",
+      "generation": 2,
+      "run_id": 2,
+      "mode": "cpu",
+      "prediction": 7,
+      "cycles": 5609425,
+      "compute_ms": 112.1885,
+      "accelerator_core_cycles": 0,
+      "accelerator_core_ms": 0.0,
+      "checksum": 18454
+    },
+    {
+      "event": "result",
+      "generation": 2,
+      "run_id": 2,
+      "mode": "accel",
+      "prediction": 7,
+      "cycles": 155077,
+      "compute_ms": 3.10154,
+      "accelerator_core_cycles": 126760,
+      "accelerator_core_ms": 2.5352,
+      "checksum": 18454
+    },
+    {
+      "event": "complete",
+      "generation": 2,
+      "run_id": 2,
+      "modes": 3
+    },
+    {
+      "event": "start",
+      "generation": 2,
+      "modes": 3,
+      "run_id": 3,
+      "trigger": "GUI"
+    },
+    {
+      "event": "result",
+      "generation": 2,
+      "run_id": 3,
+      "mode": "cpu",
+      "prediction": 7,
+      "cycles": 5609425,
+      "compute_ms": 112.1885,
+      "accelerator_core_cycles": 0,
+      "accelerator_core_ms": 0.0,
+      "checksum": 18454
+    },
+    {
+      "event": "result",
+      "generation": 2,
+      "run_id": 3,
+      "mode": "accel",
+      "prediction": 7,
+      "cycles": 155077,
+      "compute_ms": 3.10154,
+      "accelerator_core_cycles": 126760,
+      "accelerator_core_ms": 2.5352,
+      "checksum": 18454
+    },
+    {
+      "event": "complete",
+      "generation": 2,
+      "run_id": 3,
+      "modes": 3
+    },
+    {
+      "event": "start",
+      "generation": 2,
+      "modes": 3,
+      "run_id": 4,
+      "trigger": "GUI"
+    },
+    {
+      "event": "result",
+      "generation": 2,
+      "run_id": 4,
+      "mode": "cpu",
+      "prediction": 7,
+      "cycles": 5609425,
+      "compute_ms": 112.1885,
+      "accelerator_core_cycles": 0,
+      "accelerator_core_ms": 0.0,
+      "checksum": 18454
+    },
+    {
+      "event": "result",
+      "generation": 2,
+      "run_id": 4,
+      "mode": "accel",
+      "prediction": 7,
+      "cycles": 155077,
+      "compute_ms": 3.10154,
+      "accelerator_core_cycles": 126760,
+      "accelerator_core_ms": 2.5352,
+      "checksum": 18454
+    },
+    {
+      "event": "complete",
+      "generation": 2,
+      "run_id": 4,
+      "modes": 3
+    },
+    {
+      "event": "start",
+      "generation": 2,
+      "modes": 3,
+      "run_id": 5,
+      "trigger": "GUI"
+    },
+    {
+      "event": "result",
+      "generation": 2,
+      "run_id": 5,
+      "mode": "cpu",
+      "prediction": 7,
+      "cycles": 5609425,
+      "compute_ms": 112.1885,
+      "accelerator_core_cycles": 0,
+      "accelerator_core_ms": 0.0,
+      "checksum": 18454
+    },
+    {
+      "event": "result",
+      "generation": 2,
+      "run_id": 5,
+      "mode": "accel",
+      "prediction": 7,
+      "cycles": 155077,
+      "compute_ms": 3.10154,
+      "accelerator_core_cycles": 126760,
+      "accelerator_core_ms": 2.5352,
+      "checksum": 18454
+    },
+    {
+      "event": "complete",
+      "generation": 2,
+      "run_id": 5,
+      "modes": 3
+    },
+    {
+      "event": "start",
+      "generation": 2,
+      "modes": 3,
+      "run_id": 6,
+      "trigger": "GUI"
+    },
+    {
+      "event": "result",
+      "generation": 2,
+      "run_id": 6,
+      "mode": "cpu",
+      "prediction": 7,
+      "cycles": 5609425,
+      "compute_ms": 112.1885,
+      "accelerator_core_cycles": 0,
+      "accelerator_core_ms": 0.0,
+      "checksum": 18454
+    },
+    {
+      "event": "result",
+      "generation": 2,
+      "run_id": 6,
+      "mode": "accel",
+      "prediction": 7,
+      "cycles": 155077,
+      "compute_ms": 3.10154,
+      "accelerator_core_cycles": 126760,
+      "accelerator_core_ms": 2.5352,
+      "checksum": 18454
+    },
+    {
+      "event": "complete",
+      "generation": 2,
+      "run_id": 6,
+      "modes": 3
+    }
+  ],
+  "report": {
+    "timestamp_utc": "2026-12-17T08:07:04.314943+00:00",
+    "board": "DE2-115",
+    "clock_hz": 50000000,
+    "upload": {
+      "generation": 2,
+      "checksum": 18454,
+      "upload_ms": 2604.9830719994134,
+      "bytes": 784,
+      "image": "vectors/digit_7/image.png",
+      "transmitted_image": "/home/ransara/Desktop/projects/DSD/MNIST_CNN_DE0_READY/outputs/gui_input_20261217_133615_954725.png",
+      "preprocessing": {
+        "polarity": "Auto background",
+        "center": false
+      }
+    },
+    "latest_run": {
+      "event": "start",
+      "generation": 2,
+      "modes": 3,
+      "run_id": 6,
+      "trigger": "GUI"
+    },
+    "results": [
+      {
+        "event": "result",
+        "generation": 2,
+        "run_id": 6,
+        "mode": "cpu",
+        "prediction": 7,
+        "cycles": 5609425,
+        "compute_ms": 112.1885,
+        "accelerator_core_cycles": 0,
+        "accelerator_core_ms": 0.0,
+        "checksum": 18454
+      },
+      {
+        "event": "result",
+        "generation": 2,
+        "run_id": 6,
+        "mode": "accel",
+        "prediction": 7,
+        "cycles": 155077,
+        "compute_ms": 3.10154,
+        "accelerator_core_cycles": 126760,
+        "accelerator_core_ms": 2.5352,
+        "checksum": 18454
+      }
+    ],
+    "predictions_match": true,
+    "compute_speedup": 36.171869458398085,
+    "timing_scope": "Compute excludes JTAG image transfer and LCD formatting; accelerator includes CPU copy/control. Latest mode results share this uploaded image; run IDs identify separate runs."
+  }
+}

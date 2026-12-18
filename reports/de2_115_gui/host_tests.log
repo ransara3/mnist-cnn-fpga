@@ -1,0 +1,21 @@
+test_accepts_quartus_24_shared_id_label (test_board_programming.BoardProgrammingTests.test_accepts_quartus_24_shared_id_label) ... ok
+test_default_selects_de2_build (test_board_programming.BoardProgrammingTests.test_default_selects_de2_build) ... ok
+test_fitted_pins_and_voltages (test_board_programming.BoardProgrammingTests.test_fitted_pins_and_voltages) ... ok
+test_legacy_board_is_explicit (test_board_programming.BoardProgrammingTests.test_legacy_board_is_explicit) ... ok
+test_list_never_programs (test_board_programming.BoardProgrammingTests.test_list_never_programs) ... ok
+test_original_sof_still_matches_manifest (test_board_programming.BoardProgrammingTests.test_original_sof_still_matches_manifest) ... ok
+test_rejects_similar_device_number (test_board_programming.BoardProgrammingTests.test_rejects_similar_device_number) ... ok
+test_rejects_wrong_fpga_before_programming (test_board_programming.BoardProgrammingTests.test_rejects_wrong_fpga_before_programming) ... ok
+test_rejects_wrong_id_even_with_matching_label (test_board_programming.BoardProgrammingTests.test_rejects_wrong_id_even_with_matching_label) ... ok
+test_fragmented_upload_and_async_event (test_gui_protocol.GuiProtocolTests.test_fragmented_upload_and_async_event) ... ok
+test_image_preparation (test_gui_protocol.GuiProtocolTests.test_image_preparation) ... ok
+test_known_crc_vector (test_gui_protocol.GuiProtocolTests.test_known_crc_vector) ... ok
+test_lcd_readback (test_gui_protocol.GuiProtocolTests.test_lcd_readback) ... ok
+test_light_mnist_pixels_are_preserved (test_gui_protocol.GuiProtocolTests.test_light_mnist_pixels_are_preserved) ... ok
+test_reject_stale_image_and_checksum (test_gui_protocol.GuiProtocolTests.test_reject_stale_image_and_checksum) ... ok
+test_result_and_corruption (test_gui_protocol.GuiProtocolTests.test_result_and_corruption) ... ok
+
+----------------------------------------------------------------------
+Ran 16 tests in 0.010s
+
+OK

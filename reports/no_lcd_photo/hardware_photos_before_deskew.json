@@ -1,0 +1,344 @@
+{
+  "board": "DE2-115",
+  "protocol_version": 3,
+  "result": "PASS",
+  "scope": "Physical FPGA; all CPU/accelerator predictions match the fixed-point reference; model correctness is evaluated separately",
+  "bitstream_sha256": "158617cf32849064e6e2ecf43cc9ccc930b48257e49ebb69ed1caa5efd23c767",
+  "images": 9,
+  "recognition_correct": 8,
+  "comparisons": [
+    {
+      "image": "handwritten_digits/1.jpeg",
+      "expected_label": 1,
+      "reference_prediction": 1,
+      "upload": {
+        "generation": 1,
+        "checksum": 5785,
+        "upload_ms": 2603.398522000134,
+        "bytes": 784
+      },
+      "results": [
+        {
+          "event": "result",
+          "generation": 1,
+          "run_id": 1,
+          "mode": "cpu",
+          "prediction": 1,
+          "cycles": 5608074,
+          "compute_ms": 112.16148,
+          "accelerator_core_cycles": 0,
+          "accelerator_core_ms": 0.0,
+          "checksum": 5785
+        },
+        {
+          "event": "result",
+          "generation": 1,
+          "run_id": 1,
+          "mode": "accel",
+          "prediction": 1,
+          "cycles": 155089,
+          "compute_ms": 3.10178,
+          "accelerator_core_cycles": 126760,
+          "accelerator_core_ms": 2.5352,
+          "checksum": 5785
+        }
+      ]
+    },
+    {
+      "image": "handwritten_digits/2.jpeg",
+      "expected_label": 2,
+      "reference_prediction": 2,
+      "upload": {
+        "generation": 2,
+        "checksum": 10617,
+        "upload_ms": 2602.4645150009746,
+        "bytes": 784
+      },
+      "results": [
+        {
+          "event": "result",
+          "generation": 2,
+          "run_id": 2,
+          "mode": "cpu",
+          "prediction": 2,
+          "cycles": 5606933,
+          "compute_ms": 112.13866,
+          "accelerator_core_cycles": 0,
+          "accelerator_core_ms": 0.0,
+          "checksum": 10617
+        },
+        {
+          "event": "result",
+          "generation": 2,
+          "run_id": 2,
+          "mode": "accel",
+          "prediction": 2,
+          "cycles": 155089,
+          "compute_ms": 3.10178,
+          "accelerator_core_cycles": 126760,
+          "accelerator_core_ms": 2.5352,
+          "checksum": 10617
+        }
+      ]
+    },
+    {
+      "image": "handwritten_digits/3.jpeg",
+      "expected_label": 3,
+      "reference_prediction": 3,
+      "upload": {
+        "generation": 3,
+        "checksum": 9469,
+        "upload_ms": 2603.588669999226,
+        "bytes": 784
+      },
+      "results": [
+        {
+          "event": "result",
+          "generation": 3,
+          "run_id": 3,
+          "mode": "cpu",
+          "prediction": 3,
+          "cycles": 5606537,
+          "compute_ms": 112.13074,
+          "accelerator_core_cycles": 0,
+          "accelerator_core_ms": 0.0,
+          "checksum": 9469
+        },
+        {
+          "event": "result",
+          "generation": 3,
+          "run_id": 3,
+          "mode": "accel",
+          "prediction": 3,
+          "cycles": 155089,
+          "compute_ms": 3.10178,
+          "accelerator_core_cycles": 126760,
+          "accelerator_core_ms": 2.5352,
+          "checksum": 9469
+        }
+      ]
+    },
+    {
+      "image": "handwritten_digits/4.jpeg",
+      "expected_label": 4,
+      "reference_prediction": 4,
+      "upload": {
+        "generation": 4,
+        "checksum": 9015,
+        "upload_ms": 2603.222765001192,
+        "bytes": 784
+      },
+      "results": [
+        {
+          "event": "result",
+          "generation": 4,
+          "run_id": 4,
+          "mode": "cpu",
+          "prediction": 4,
+          "cycles": 5604095,
+          "compute_ms": 112.0819,
+          "accelerator_core_cycles": 0,
+          "accelerator_core_ms": 0.0,
+          "checksum": 9015
+        },
+        {
+          "event": "result",
+          "generation": 4,
+          "run_id": 4,
+          "mode": "accel",
+          "prediction": 4,
+          "cycles": 155089,
+          "compute_ms": 3.10178,
+          "accelerator_core_cycles": 126760,
+          "accelerator_core_ms": 2.5352,
+          "checksum": 9015
+        }
+      ]
+    },
+    {
+      "image": "handwritten_digits/5.jpeg",
+      "expected_label": 5,
+      "reference_prediction": 5,
+      "upload": {
+        "generation": 5,
+        "checksum": 10841,
+        "upload_ms": 2603.174408999621,
+        "bytes": 784
+      },
+      "results": [
+        {
+          "event": "result",
+          "generation": 5,
+          "run_id": 5,
+          "mode": "cpu",
+          "prediction": 5,
+          "cycles": 5603557,
+          "compute_ms": 112.07114,
+          "accelerator_core_cycles": 0,
+          "accelerator_core_ms": 0.0,
+          "checksum": 10841
+        },
+        {
+          "event": "result",
+          "generation": 5,
+          "run_id": 5,
+          "mode": "accel",
+          "prediction": 5,
+          "cycles": 155089,
+          "compute_ms": 3.10178,
+          "accelerator_core_cycles": 126760,
+          "accelerator_core_ms": 2.5352,
+          "checksum": 10841
+        }
+      ]
+    },
+    {
+      "image": "handwritten_digits/6.jpeg",
+      "expected_label": 6,
+      "reference_prediction": 6,
+      "upload": {
+        "generation": 6,
+        "checksum": 10802,
+        "upload_ms": 2603.4963029997016,
+        "bytes": 784
+      },
+      "results": [
+        {
+          "event": "result",
+          "generation": 6,
+          "run_id": 6,
+          "mode": "cpu",
+          "prediction": 6,
+          "cycles": 5604912,
+          "compute_ms": 112.09824,
+          "accelerator_core_cycles": 0,
+          "accelerator_core_ms": 0.0,
+          "checksum": 10802
+        },
+        {
+          "event": "result",
+          "generation": 6,
+          "run_id": 6,
+          "mode": "accel",
+          "prediction": 6,
+          "cycles": 155089,
+          "compute_ms": 3.10178,
+          "accelerator_core_cycles": 126760,
+          "accelerator_core_ms": 2.5352,
+          "checksum": 10802
+        }
+      ]
+    },
+    {
+      "image": "handwritten_digits/7.jpeg",
+      "expected_label": 7,
+      "reference_prediction": 7,
+      "upload": {
+        "generation": 7,
+        "checksum": 6363,
+        "upload_ms": 2603.2347769996704,
+        "bytes": 784
+      },
+      "results": [
+        {
+          "event": "result",
+          "generation": 7,
+          "run_id": 7,
+          "mode": "cpu",
+          "prediction": 7,
+          "cycles": 5606040,
+          "compute_ms": 112.1208,
+          "accelerator_core_cycles": 0,
+          "accelerator_core_ms": 0.0,
+          "checksum": 6363
+        },
+        {
+          "event": "result",
+          "generation": 7,
+          "run_id": 7,
+          "mode": "accel",
+          "prediction": 7,
+          "cycles": 155089,
+          "compute_ms": 3.10178,
+          "accelerator_core_cycles": 126760,
+          "accelerator_core_ms": 2.5352,
+          "checksum": 6363
+        }
+      ]
+    },
+    {
+      "image": "handwritten_digits/8.jpeg",
+      "expected_label": 8,
+      "reference_prediction": 2,
+      "upload": {
+        "generation": 8,
+        "checksum": 9070,
+        "upload_ms": 2603.454514999612,
+        "bytes": 784
+      },
+      "results": [
+        {
+          "event": "result",
+          "generation": 8,
+          "run_id": 8,
+          "mode": "cpu",
+          "prediction": 2,
+          "cycles": 5605121,
+          "compute_ms": 112.10242,
+          "accelerator_core_cycles": 0,
+          "accelerator_core_ms": 0.0,
+          "checksum": 9070
+        },
+        {
+          "event": "result",
+          "generation": 8,
+          "run_id": 8,
+          "mode": "accel",
+          "prediction": 2,
+          "cycles": 155089,
+          "compute_ms": 3.10178,
+          "accelerator_core_cycles": 126760,
+          "accelerator_core_ms": 2.5352,
+          "checksum": 9070
+        }
+      ]
+    },
+    {
+      "image": "handwritten_digits/9.jpeg",
+      "expected_label": 9,
+      "reference_prediction": 9,
+      "upload": {
+        "generation": 9,
+        "checksum": 7908,
+        "upload_ms": 2603.8085219988716,
+        "bytes": 784
+      },
+      "results": [
+        {
+          "event": "result",
+          "generation": 9,
+          "run_id": 9,
+          "mode": "cpu",
+          "prediction": 9,
+          "cycles": 5608805,
+          "compute_ms": 112.1761,
+          "accelerator_core_cycles": 0,
+          "accelerator_core_ms": 0.0,
+          "checksum": 7908
+        },
+        {
+          "event": "result",
+          "generation": 9,
+          "run_id": 9,
+          "mode": "accel",
+          "prediction": 9,
+          "cycles": 155089,
+          "compute_ms": 3.10178,
+          "accelerator_core_cycles": 126760,
+          "accelerator_core_ms": 2.5352,
+          "checksum": 7908
+        }
+      ]
+    }
+  ]
+}

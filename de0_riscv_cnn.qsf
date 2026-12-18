@@ -1,0 +1,54 @@
+# DE0-Nano: PicoRV32 software CNN and CPU-controlled CNN accelerator.
+# Separate project: preserve the original DE2-115 QSF and generated IP.
+set_global_assignment -name FAMILY "Cyclone IV E"
+set_global_assignment -name DEVICE EP4CE22F17C6
+set_global_assignment -name TOP_LEVEL_ENTITY riscv_cnn_top
+set_global_assignment -name ORIGINAL_QUARTUS_VERSION 16.1.0
+set_global_assignment -name PROJECT_OUTPUT_DIRECTORY output_files/de0_riscv
+set_global_assignment -name NUM_PARALLEL_PROCESSORS 2
+set_global_assignment -name MIN_CORE_JUNCTION_TEMP 0
+set_global_assignment -name MAX_CORE_JUNCTION_TEMP 85
+set_global_assignment -name RESERVE_ALL_UNUSED_PINS "AS INPUT TRI-STATED"
+
+set_global_assignment -name VERILOG_FILE rtl/cpu/picorv32.v
+set_global_assignment -name VERILOG_FILE rtl/cpu/cpu_ram32.v
+set_global_assignment -name VERILOG_FILE rtl/cpu/riscv_cnn_soc.v
+set_global_assignment -name VERILOG_FILE rtl/mac16_acc40.v
+set_global_assignment -name VERILOG_FILE rtl/conv_layer.v
+set_global_assignment -name VERILOG_FILE rtl/pool_relu.v
+set_global_assignment -name VERILOG_FILE rtl/fc_layer.v
+set_global_assignment -name VERILOG_FILE rtl/cnn_core.v
+set_global_assignment -name VERILOG_FILE rtl/riscv_cnn_top.v
+
+# Generate ip_de0/jtag_link.qsys before compiling this project.
+# Only this new QIP is included; the previous jtag_link QIP is not used.
+set_global_assignment -name QIP_FILE ip_de0/jtag_link/synthesis/jtag_link.qip
+set_global_assignment -name SDC_FILE de0_riscv_cnn.sdc
+
+# 50 MHz oscillator.
+set_location_assignment PIN_R8 -to CLOCK_50
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to CLOCK_50
+
+# Prediction digit, bit 0 is the least significant bit.
+set_location_assignment PIN_A15 -to LED[0]
+set_location_assignment PIN_A13 -to LED[1]
+set_location_assignment PIN_B13 -to LED[2]
+set_location_assignment PIN_A11 -to LED[3]
+# Completion and image-received flags.
+set_location_assignment PIN_D1 -to LED[4]
+set_location_assignment PIN_F3 -to LED[5]
+# Error flags: both should stay off during normal operation.
+set_location_assignment PIN_B1 -to LED[6]
+set_location_assignment PIN_L3 -to LED[7]
+set_instance_assignment -name IO_STANDARD "3.3-V LVTTL" -to LED[*]
+
+set_global_assignment -name LAST_QUARTUS_VERSION "16.1.0 Lite Edition"
+set_global_assignment -name RESERVE_ALL_UNUSED_PINS_NO_OUTPUT_GND "AS INPUT TRI-STATED"
+set_global_assignment -name PARTITION_NETLIST_TYPE SOURCE -section_id Top
+set_global_assignment -name PARTITION_FITTER_PRESERVATION_LEVEL PLACEMENT_AND_ROUTING -section_id Top
+set_global_assignment -name PARTITION_COLOR 16764057 -section_id Top
+
+# Force CPU firmware RAM into Intel embedded M9K blocks.
+set_global_assignment -name VERILOG_MACRO "USE_ALTERA_CPU_RAM=1"
+
+set_instance_assignment -name PARTITION_HIERARCHY root_partition -to | -section_id Top

@@ -1,0 +1,24 @@
+{
+  "scope": "RTL functional simulation with PicoRV32 executing linked CNN firmware and a behavioural Avalon UART model; no physical FPGA measurement",
+  "image": "vectors/digit_7/image.png",
+  "compiler": "riscv64-unknown-elf-gcc 14.2.0+19",
+  "cpu_configuration": {
+    "isa": "RV32IM",
+    "fast_multiply": true,
+    "divide": true,
+    "barrel_shifter": true,
+    "irq": false
+  },
+  "cpu_software_cycles": 5621405,
+  "cpu_controlled_acceleration_cycles": 155061,
+  "accelerator_core_cycles": 126760,
+  "clock_hz": 50000000,
+  "cpu_prediction": 7,
+  "accelerator_prediction": 7,
+  "cpu_scores_checked": 10,
+  "accelerator_scores_checked": 10,
+  "input_checksum_checked": true,
+  "uart_wait_states_injected": true,
+  "speedup": 36.252861776978094,
+  "result": "PASS"
+}

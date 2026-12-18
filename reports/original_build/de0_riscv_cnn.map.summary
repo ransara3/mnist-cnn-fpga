@@ -1,0 +1,14 @@
+Analysis & Synthesis Status : Successful - Wed Dec 16 18:59:44 2026
+Quartus Prime Version : 16.1.0 Build 196 10/24/2016 SJ Lite Edition
+Revision Name : de0_riscv_cnn
+Top-level Entity Name : riscv_cnn_top
+Family : Cyclone IV E
+Total logic elements : 4,059
+    Total combinational functions : 3,793
+    Dedicated logic registers : 1,763
+Total registers : 1763
+Total pins : 9
+Total virtual pins : 0
+Total memory bits : 323,152
+Embedded Multiplier 9-bit elements : 14
+Total PLLs : 0

@@ -1,0 +1,26 @@
+{
+  "image": "inputs\\my_digit.png",
+  "clock_hz": 50000000,
+  "results": [
+    {
+      "mode": "cpu",
+      "prediction": 4,
+      "cycles": 5607776,
+      "compute_ms": 112.15552,
+      "accelerator_core_cycles": 0,
+      "accelerator_core_ms": 0.0,
+      "transaction_ms": 3016.1237999855075
+    },
+    {
+      "mode": "accel",
+      "prediction": 4,
+      "cycles": 155061,
+      "compute_ms": 3.10122,
+      "accelerator_core_cycles": 126760,
+      "accelerator_core_ms": 2.5352,
+      "transaction_ms": 2856.8506999872625
+    }
+  ],
+  "scope": "CPU software versus CPU-controlled acceleration; accelerated timing includes CPU pixel-copy/control overhead",
+  "speedup": 36.16496733543573
+}

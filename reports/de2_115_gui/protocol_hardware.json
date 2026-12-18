@@ -1,0 +1,50 @@
+{
+  "scope": "Physical DE2-115, GUI protocol v2, upload-only then GUI-triggered both",
+  "upload": {
+    "generation": 1,
+    "checksum": 18454,
+    "upload_ms": 2603.1749899993883,
+    "bytes": 784
+  },
+  "events": [
+    {
+      "event": "start",
+      "generation": 1,
+      "modes": 3,
+      "run_id": 1,
+      "trigger": "GUI"
+    },
+    {
+      "event": "result",
+      "generation": 1,
+      "run_id": 1,
+      "mode": "cpu",
+      "prediction": 7,
+      "cycles": 5609425,
+      "compute_ms": 112.1885,
+      "accelerator_core_cycles": 0,
+      "accelerator_core_ms": 0.0,
+      "checksum": 18454
+    },
+    {
+      "event": "result",
+      "generation": 1,
+      "run_id": 1,
+      "mode": "accel",
+      "prediction": 7,
+      "cycles": 155077,
+      "compute_ms": 3.10154,
+      "accelerator_core_cycles": 126760,
+      "accelerator_core_ms": 2.5352,
+      "checksum": 18454
+    },
+    {
+      "event": "complete",
+      "generation": 1,
+      "run_id": 1,
+      "modes": 3
+    }
+  ],
+  "bitstream_sha256": "88de185f52a21b53515c99d4cca2af7a88c63cb38dbdfc40e9b73dbb9f01b80c",
+  "result": "PASS"
+}

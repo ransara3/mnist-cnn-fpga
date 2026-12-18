@@ -1,0 +1,20 @@
+Info: Starting: Create HDL design files for synthesis
+Info: qsys-generate /home/ransara/Desktop/projects/DSD/MNIST_CNN_DE0_READY/ip_de2_115/jtag_link.qsys --synthesis=VERILOG --output-directory=/home/ransara/Desktop/projects/DSD/MNIST_CNN_DE0_READY/ip_de2_115/jtag_link/synthesis --family="Cyclone IV E" --part=EP4CE115F29C7
+Progress: Loading ip_de2_115/jtag_link.qsys
+Progress: Reading input file
+Progress: Adding clk_0 [clock_source 24.1]
+Progress: Parameterizing module clk_0
+Progress: Adding jtag_uart_0 [altera_avalon_jtag_uart 24.1]
+Progress: Parameterizing module jtag_uart_0
+Progress: Building connections
+Progress: Parameterizing connections
+Progress: Validating
+Progress: Done reading input file
+Info: jtag_link.jtag_uart_0: JTAG UART IP input clock need to be at least double (2x) the operating frequency of JTAG TCK on board
+Warning: jtag_link.jtag_uart_0: Interrupt sender jtag_uart_0.irq is not connected to an interrupt receiver
+Info: jtag_link: Generating "jtag_link" for QUARTUS_SYNTH
+Info: jtag_uart_0: "jtag_link" instantiated altera_avalon_jtag_uart "jtag_uart_0"
+Info: rst_controller: "jtag_link" instantiated altera_reset_controller "rst_controller"
+Info: jtag_link: Done "jtag_link" with 3 modules, 10 files
+Info: qsys-generate succeeded.
+Info: Finished: Create HDL design files for synthesis

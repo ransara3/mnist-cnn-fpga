@@ -1,0 +1,10 @@
+PASS: upload waits for a key; version and checksum verified
+PASS: KEY1 accelerator event, result, core clocks and CRC
+Simulation progress: 1000000 CPU clocks, pc=000008e4
+Simulation progress: 2000000 CPU clocks, pc=000008ac
+Simulation progress: 3000000 CPU clocks, pc=000008b4
+Simulation progress: 4000000 CPU clocks, pc=000008a0
+Simulation progress: 5000000 CPU clocks, pc=000008a4
+Simulation progress: 6000000 CPU clocks, pc=0000028c
+GUI SOC PASSED: upload-only, button events, both results, CPU scores, CRC and no queued busy press
+sim/tb_gui_soc.sv:215: $finish called at 122742040000 (1ps)

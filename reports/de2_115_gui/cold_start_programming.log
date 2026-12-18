@@ -1,0 +1,37 @@
+1) USB-Blaster [1-2]
+  020F70DD   10CL120(Y|Z)/EP3C120/..
+
+Programming de2-115: /home/ransara/Desktop/projects/DSD/MNIST_CNN_DE0_READY/output_files/de2_115_riscv/de2_115_riscv_cnn.sof
+Info: *******************************************************************
+Info: Running Quartus Prime Programmer
+    Info: Version 24.1std.0 Build 1077 03/04/2025 SC Lite Edition
+    Info: Copyright (C) 2025  Altera Corporation. All rights reserved.
+    Info: Your use of Altera Corporation's design tools, logic functions 
+    Info: and other software and tools, and any partner logic 
+    Info: functions, and any output files from any of the foregoing 
+    Info: (including device programming or simulation files), and any 
+    Info: associated documentation or information are expressly subject 
+    Info: to the terms and conditions of the Altera Program License 
+    Info: Subscription Agreement, the Altera Quartus Prime License Agreement,
+    Info: the Altera IP License Agreement, or other applicable license
+    Info: agreement, including, without limitation, that your use is for
+    Info: the sole purpose of programming logic devices manufactured by
+    Info: Altera and sold by Altera or its authorized distributors.  Please
+    Info: refer to the Altera Software License Subscription Agreements 
+    Info: on the Quartus Prime software download page.
+    Info: Processing started: Thu Dec 17 13:35:36 2026
+Info: Command: quartus_pgm -c 1 -m jtag -o p;/home/ransara/Desktop/projects/DSD/MNIST_CNN_DE0_READY/output_files/de2_115_riscv/de2_115_riscv_cnn.sof@1
+Info (213045): Using programming cable "USB-Blaster [1-2]"
+Info (213011): Using programming file /home/ransara/Desktop/projects/DSD/MNIST_CNN_DE0_READY/output_files/de2_115_riscv/de2_115_riscv_cnn.sof with checksum 0x0094F84C for device EP4CE115F29@1
+Info (209060): Started Programmer operation at Thu Dec 17 13:35:37 2026
+Info (209016): Configuring device index 1
+Info (209017): Device 1 contains JTAG ID code 0x020F70DD
+Info (209007): Configuration succeeded -- 1 device(s) configured
+Info (209011): Successfully performed operation(s)
+Info (209061): Ended Programmer operation at Thu Dec 17 13:35:43 2026
+Info: Quartus Prime Programmer was successful. 0 errors, 0 warnings
+    Info: Peak virtual memory: 304 megabytes
+    Info: Processing ended: Thu Dec 17 13:35:43 2026
+    Info: Elapsed time: 00:00:07
+    Info: Total CPU time (on all processors): 00:00:00
+FPGA PROGRAMMED. Leave it powered and run a prediction command.
